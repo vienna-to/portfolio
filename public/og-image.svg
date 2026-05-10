@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="hatch" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#16110D" stroke-width="1" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#FFFDF7"/>
+
+  <!-- Layered editorial blocks behind type -->
+  <rect x="780" y="80" width="320" height="400" fill="#E63329" transform="rotate(-4 940 280)"/>
+  <rect x="980" y="120" width="120" height="120" fill="#E8B441" transform="rotate(8 1040 180)"/>
+  <rect x="760" y="420" width="80" height="80" fill="#1F3A8A" transform="rotate(-15 800 460)"/>
+
+  <!-- Top label strip -->
+  <rect x="0" y="40" width="1200" height="1" fill="#16110D" opacity="0.1"/>
+  <text x="600" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="500" letter-spacing="4" fill="#16110D" opacity="0.7">UI/UX DESIGNER  ·  DIGITAL DESIGNER  ·  BRAND BUILDER</text>
+  <rect x="0" y="80" width="1200" height="1" fill="#16110D" opacity="0.1"/>
+
+  <!-- Greeting kicker -->
+  <text x="80" y="155" font-family="Inter, sans-serif" font-size="14" font-weight="600" letter-spacing="6" fill="#E63329">GREETINGS</text>
+
+  <!-- Name -->
+  <text x="80" y="320" font-family="'Bodoni Moda', 'Didot', serif" font-size="200" font-weight="900" fill="#16110D" letter-spacing="-4">Vienna</text>
+  <text x="80" y="490" font-family="'Bodoni Moda', 'Didot', serif" font-size="200" font-weight="900" fill="#E63329" letter-spacing="-4">To</text>
+
+  <!-- Title -->
+  <text x="80" y="555" font-family="'Bodoni Moda', 'Didot', serif" font-size="36" fill="#16110D" opacity="0.85">UI/UX &amp; Digital Designer</text>
+
+  <!-- Est. 2022 script -->
+  <text x="80" y="595" font-family="'Caveat', cursive" font-size="32" fill="#E63329" transform="rotate(-3 200 590)">Est. 2022</text>
+
+  <!-- Photo placeholder block -->
+  <rect x="800" y="120" width="320" height="400" fill="#FAF3E3" stroke="#16110D" stroke-width="3"/>
+  <rect x="800" y="120" width="320" height="400" fill="url(#hatch)"/>
+  <rect x="858" y="176" width="176" height="280" fill="#E63329" opacity="0.92"/>
+  <rect x="1010" y="232" width="90" height="168" fill="#E8B441"/>
+  <rect x="838" y="424" width="135" height="4" fill="#1F3A8A"/>
+
+  <!-- VT in placeholder -->
+  <text x="960" y="345" text-anchor="middle" font-family="'Bodoni Moda', 'Didot', serif" font-size="120" font-weight="900" fill="#FFFDF7" opacity="0.95">VT</text>
+</svg>
